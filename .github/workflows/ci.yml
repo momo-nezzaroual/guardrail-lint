@@ -1,0 +1,46 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install test runner
+        run: python -m pip install --upgrade pip pytest
+
+      - name: Unit tests
+        run: python -m pytest
+
+      - name: Clean example must pass in strict mode
+        run: python guardrail_lint.py examples/good --strict
+
+      - name: Broken example must fail with GR006
+        run: |
+          set +e
+          output=$(python guardrail_lint.py examples/bad --strict)
+          status=$?
+          set -e
+          echo "$output"
+          test "$status" -eq 1
+          echo "$output" | grep -q GR006
+
+      - name: JSON output must stay machine-readable
+        run: python guardrail_lint.py examples/bad --json | python -c "import json,sys; d=json.load(sys.stdin); assert d['errors'] == 1, d"
