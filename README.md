@@ -2,6 +2,10 @@
 
 Static checks for AI coding-agent guardrails.
 
+[![ci](https://github.com/momo-nezzaroual/guardrail-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/momo-nezzaroual/guardrail-lint/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/momo-nezzaroual/guardrail-lint)](https://github.com/momo-nezzaroual/guardrail-lint/releases)
+[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Most repositories that claim to have guardrails have two files: a prose instruction file
 (`AGENTS.md` / `CLAUDE.md`) telling the agent what not to do, and a permission file with
 `allow` / `ask` / `deny` patterns for tools. Both can look installed and enforce nothing.
