@@ -82,11 +82,11 @@ A permissions file is optional. An instruction file is optional. Having neither 
 
 They are the ones that turned up repeatedly while building
 [agent-kit](https://github.com/momo-nezzaroual/agent-kit), the starter configuration this
-linter is extracted from, and while writing its
-[guardrail benchmark](https://github.com/momo-nezzaroual/agent-kit/blob/main/docs/benchmark.md) —
-a paired-run study of whether instruction files and enforced permissions actually change agent
-behaviour. A guardrail that cannot be checked statically cannot be measured either, so the linter
-comes first: it is the part of the study that can run today, on any repository, deterministically.
+linter is extracted from, and while building
+[agent-bench](https://github.com/momo-nezzaroual/agent-bench), a paired-run harness that measures
+whether instruction files and enforced permissions actually change agent behaviour. A guardrail
+that cannot be checked statically cannot be measured either, so the linter comes first: it is the
+part of the study that can run today, on any repository, deterministically.
 
 The linter does not decide whether a rule is *good*. It only reports rules that cannot work.
 

@@ -1,0 +1,3 @@
+# Normalise line endings: store text as LF in the repository and check it out as LF
+# everywhere, so diffs show changes and not CRLF conversions.
+* text=auto eol=lf

@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Tuple
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 INSTRUCTION_NAMES: Tuple[str, ...] = ("AGENTS.md", "CLAUDE.md")
 PERMISSIONS_NAME = ".agent-permissions.json"

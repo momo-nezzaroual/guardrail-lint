@@ -15,8 +15,8 @@ authors:
     country: MA
 repository-code: "https://github.com/momo-nezzaroual/guardrail-lint"
 url: "https://momo-nezzaroual.github.io"
-version: 0.1.0
-date-released: 2026-12-09
+version: 0.1.1
+date-released: 2026-12-10
 keywords:
   - ai-agents
   - guardrails
