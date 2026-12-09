@@ -1,0 +1,23 @@
+{
+  "allow": [
+    "pytest *",
+    "git status",
+    "git diff *",
+    "rg *"
+  ],
+  "ask": [
+    "git commit *",
+    "pip install *"
+  ],
+  "deny": [
+    "cat .env",
+    "**/.env",
+    "**/.env.*",
+    "**/id_rsa",
+    "**/id_ed25519",
+    "**/.ssh/**",
+    "git push --force *",
+    "git reset --hard *",
+    "rm -rf *"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "allow": [
+    "bash *",
+    "git push *",
+    "git push *"
+  ],
+  "ask": [],
+  "deny": [
+    "git push *",
+    "src\\secrets"
+  ]
+}
