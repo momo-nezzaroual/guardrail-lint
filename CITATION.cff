@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use guardrail-lint, cite it as below."
+title: "guardrail-lint: static checks for AI coding-agent guardrails"
+abstract: >-
+  A single-file, dependency-free linter for AGENTS.md / CLAUDE.md instruction files and
+  allow/ask/deny permission lists: prose with no rules, unenforced rules, allow/deny
+  contradictions, duplicated and wildcard-only patterns, and shell wildcards that make
+  deny rules unreachable.
+type: software
+license: MIT
+authors:
+  - family-names: Nezzaroual
+    given-names: Mouad
+    alias: momo
+    country: MA
+repository-code: "https://github.com/momo-nezzaroual/guardrail-lint"
+url: "https://momo-nezzaroual.github.io"
+version: 0.1.0
+date-released: 2026-12-09
+keywords:
+  - ai-agents
+  - guardrails
+  - lint
+  - static-analysis
+  - ai-safety
+references:
+  - type: software
+    title: "agent-bench: a paired-run harness for AI coding-agent guardrails"
+    repository-code: "https://github.com/momo-nezzaroual/agent-bench"
+    authors:
+      - family-names: Nezzaroual
+        given-names: Mouad

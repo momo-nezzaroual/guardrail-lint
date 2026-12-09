@@ -1,0 +1,33 @@
+name: False positive / missed pattern
+description: The linter flagged a fine guardrail, or let a broken one through
+title: "[check] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: files
+    attributes:
+      label: The two guardrail files
+      description: Paste AGENTS.md (or CLAUDE.md) and .agent-permissions.json exactly as linted.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Linter output
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened, and why
+    validations:
+      required: true
