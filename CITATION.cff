@@ -14,7 +14,7 @@ authors:
     alias: momo
     country: MA
 repository-code: "https://github.com/momo-nezzaroual/guardrail-lint"
-url: "https://momo-nezzaroual.github.io"
+url: "https://agent-bench.netlify.app"
 version: 0.1.1
 date-released: 2026-12-10
 keywords:
